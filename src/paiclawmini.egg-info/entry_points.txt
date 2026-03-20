@@ -1,0 +1,2 @@
+[console_scripts]
+paiclawmini = paiclawmini.cli:app
